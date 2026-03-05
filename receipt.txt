@@ -1,0 +1,16 @@
+QuickCart Receipt
+-------------------
+Items Purchased:
+﻿Milk - 80.00
+Bread - 65.00
+Eggs - 120.00
+Coffee - 150.00
+Chocolate - 199.75
+Rice - 52.30
+Chicken - 700.00
+---------------------------
+Subtotal: 1367.05
+---------------------------
+Discount Applied: 136.71
+---------------------------
+Total After Discount: 1230.35

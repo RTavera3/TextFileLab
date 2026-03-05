@@ -1,0 +1,3 @@
+﻿Coffee,150
+Lunch,220
+Transportation,50
